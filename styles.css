@@ -1,0 +1,132 @@
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    background: linear-gradient(#0d2338,#b6255f) ;
+    color: #ffffff;
+      /* when using flex display we can use justify-content to adjest horizontal position, and align-item to vertically align and to remove streaching like things. but when flex diretion is columns then it works in opasite way. That means justify content  align items in vertically and align items do it in horizontally. Still use to remove straches. */
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#title1{
+    font-size: 50px;
+}
+#round-img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #b6255f;
+
+}
+
+h1,#bday-age,#bday-date, .gift-title, .gift-hint, .footer{
+    text-shadow: 3px 5px 5px black;
+
+}
+
+#bday-age{
+    background: #b6255f;
+    padding:5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date{
+    background: #b6255f;
+    padding:5px 10px;
+    margin: 0px;
+    border-radius: 5px;
+}
+
+.gift-section{
+    margin-top: 60px;
+}
+
+.gift-img{
+    background-image: url("images/gift-img.jpg");
+    background-size: cover;
+    width:400px;
+    height: 400px;
+    border: 3px solid #ffffff;
+    border-radius: 20px;
+    margin: 0px auto;
+    
+
+}
+
+.gift-title{
+    margin-bottom:15px;
+}
+
+.gift-hint{
+    margin-top: 0px;
+}
+
+#gift1:hover{
+    background-image: url("images/one_direction_resized.gif");
+    background-size: cover;
+}
+
+#gift2:hover{
+    background-image: url("images/Shocked\ One\ Direction\ GIF.gif");
+    background-size: cover;
+    height: 425px;
+}
+
+#complement-word{
+    visibility: hidden;
+}
+
+#gift3:hover{
+    background-image: url("images/devil\ genius.gif");
+    background-size: cover;
+    
+}
+
+#gift3:hover #complement-word {
+  visibility: visible;
+  font-size: 50px;
+}
+
+#gift4:hover{
+    background-image: url("images/Lisa_gif.gif");
+    background-size: cover;
+    
+}
+
+#gift5{
+    height: 600px;
+    width: 600px;
+
+}
+#birthday-wish{
+    visibility: hidden;
+}
+
+#gift5:hover{
+    background-image: url("images/Happy\ birth\ day.gif");
+    background-size: cover;
+    
+}
+
+#gift5:hover #birthday-wish {
+  visibility: visible;
+  font-size: 50px;
+}
+.footer{
+    font-style: italic;
+    margin: 40px auto 10px auto;
+    width: 400px;
+}
+
+#underline-text{
+    text-decoration: none;
+    border-bottom: 2px solid white;
+    color: white;
+}
